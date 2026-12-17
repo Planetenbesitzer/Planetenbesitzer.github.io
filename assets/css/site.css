@@ -45,16 +45,6 @@ strong{font-weight:600}
 .research-number{font:italic 13px/1.7 var(--serif);color:var(--accent);padding-top:1px}
 .research-row h3{font-size:14px;font-weight:600;line-height:1.6;margin-bottom:3px}
 .research-row p{font-size:13px;line-height:1.8;color:var(--muted)}
-.publication-date{font-size:14px;color:var(--accent);margin-bottom:10px}
-.publication h3{font:normal 23px/1.4 var(--serif);margin-bottom:12px}
-.publication h3 a:hover{text-decoration:underline}
-.publication-authors{font-size:14px;line-height:1.8;color:var(--muted);margin-bottom:8px}
-.publication-authors strong{color:var(--ink)}
-.publication-journal{font-size:16px;margin-bottom:12px}
-.publication-summary{font-size:16px;line-height:1.8;color:var(--muted)}
-.publication-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.publication-links a{border:1px solid #d7d5c9;padding:4px 12px;font-size:14px;line-height:1.7}
-.publication-links a:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .talk{display:grid;grid-template-columns:204px minmax(0,1fr);gap:23px;align-items:start;padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
 .talk-preview{border:1px solid var(--line);background:var(--soft);margin-top:4px;overflow:hidden;box-shadow:0 3px 9px #242b2b07}
 .talk-preview img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .2s ease}
